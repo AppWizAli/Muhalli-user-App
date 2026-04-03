@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootProfileOverview"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_alt">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_20">
+
+        <TextView
+            style="@style/TextAppearance.Muhalli.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/profile_overview_title" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.Muhalli.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_20"
+            app:cardBackgroundColor="@color/primary"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_20">
+
+                <TextView
+                    style="@style/TextAppearance.Muhalli.Section"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/profile_store_name"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    style="@style/TextAppearance.Muhalli.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:text="@string/profile_store_type"
+                    android:textColor="@color/white" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/editProfileButton"
+                    style="@style/Widget.Muhalli.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/profile_edit_profile" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/contactInfoText"
+            style="@style/TextAppearance.Muhalli.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_16" />
+
+        <LinearLayout
+            android:id="@+id/profileOverviewMenuContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_16"
+            android:orientation="vertical" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/logoutButton"
+            style="@style/Widget.Muhalli.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/space_16"
+            android:text="@string/profile_logout" />
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

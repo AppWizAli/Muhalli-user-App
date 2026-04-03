@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.LocalMarketPlacePlateformMuhalli" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryContainer">@color/primary_soft</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_green</item>
+        <item name="colorTertiary">@color/accent_warning</item>
+        <item name="android:windowBackground">@color/surface_alt</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="materialButtonStyle">@style/Widget.Muhalli.Button.Primary</item>
+        <item name="chipStyle">@style/Widget.Muhalli.Chip</item>
+        <item name="textInputStyle">@style/Widget.Muhalli.TextInputLayout</item>
+    </style>
+</resources>
